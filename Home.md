@@ -5,3 +5,4 @@
 - Decided to take Implementation of [TCP Jersey](http://ieeexplore.ieee.org/abstract/document/1295061/) as a part of course assignment. 
 - Completed the setting up a GitHub repo for this project.
 - Uploaded ns-3-dev source code to the GitHub repository.
+- Added > tcp-jersey{.cc,.h}

@@ -20,11 +20,11 @@
 
 ### Week 5 (April 3 - 9, 2017)
 - Applied [ECN Patch](https://codereview.appspot.com/314790043/) for ECN Support
-- Reorganized TCP-Jersey
+- Reorganised TCP-Jersey
+- Started creating topology helper for example
 
 ### Week 6 (April 10 - 16, 2017)
-- Applied [ECN Patch](https://codereview.appspot.com/314790043/)
-- Reorganized TCP-Jersey
+- Reorganised TCP-Jersey
 
 
 
@@ -37,4 +37,4 @@
 
 ### List of files newly added:
 - `src/internet/model/tcp-jersey.cc`
-- `src/internet/model/blue-queue-disc.h`
+- `src/internet/model/tcp-jersey.h`

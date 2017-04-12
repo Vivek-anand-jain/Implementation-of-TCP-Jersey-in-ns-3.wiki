@@ -19,14 +19,12 @@
 - Started Implementing TCP-Jersey
 
 ### Week 5 (April 3 - 9, 2017)
-- Applied [ECN Patch](https://codereview.appspot.com/314790043/) for ECN Support
+- Applied [ECN Patch](https://codereview.appspot.com/314790043/)
 - Reorganised TCP-Jersey
 - Started creating topology helper for example
 
 ### Week 6 (April 10 - 16, 2017)
 - Reorganised TCP-Jersey
-
-
 
 ### List of files modified:
 - `src/internet/wscript`

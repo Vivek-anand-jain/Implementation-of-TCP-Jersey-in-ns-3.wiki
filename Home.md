@@ -25,6 +25,7 @@
 
 ### Week 6 (April 10 - 16, 2017)
 - Reorganised TCP-Jersey
+- Added Examples
 
 ### List of files modified:
 - `src/internet/wscript`
@@ -32,7 +33,14 @@
 - `src/internet/model/tcp-congestion-ops.h`
 - `src/internet/model/tcp-socket-base.cc`
 - `src/internet/model/tcp-socket-base.h`
+- `src/point-to-point-layout/wscript`
+- `examples/tcp/wscript`
 
 ### List of files newly added:
-- `src/internet/model/tcp-jersey.cc`
 - `src/internet/model/tcp-jersey.h`
+- `src/internet/model/tcp-jersey.cc`
+- `src/point-to-point-layout/model/wireless-jersey.h`
+- `src/point-to-point-layout/model/wireless-jersey.cc`
+- `examples/tcp/jersey-goodput.cc`
+- `examples/tcp/jersey-fairness.cc`
+- `examples/tcp/jersey-vs-other-tcps.cc`

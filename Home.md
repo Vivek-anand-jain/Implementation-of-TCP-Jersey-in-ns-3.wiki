@@ -35,6 +35,7 @@
 - `src/internet/model/tcp-socket-base.h`
 - `src/point-to-point-layout/wscript`
 - `examples/tcp/wscript`
+- `examples/tcp/tcp-variants-comparison.cc`
 
 ### List of files newly added:
 - `src/internet/model/tcp-jersey.h`

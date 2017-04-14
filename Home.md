@@ -25,6 +25,7 @@
 
 ### Week 6 (April 10 - 16, 2017)
 - Reorganised TCP-Jersey
+- Added topology helper 
 - Added Examples
 
 ### List of files modified:
